@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "runecooldown",
+  "version": "${version}",
+  "name": "Rune Cooldown HUD",
+  "description": "Shows a panel with your Factions rune ability cooldowns, read from boss bars, chat and your items. Press K to move and resize it.",
+  "authors": [
+    "You"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.runecooldown.RuneCooldownClient"
+    ]
+  },
+  "mixins": [
+    "runecooldown.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.14.0",
+    "minecraft": "~1.18.2",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}

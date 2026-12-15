@@ -1,0 +1,1550 @@
+{
+ "source": "https://www.mc-complex.com/forums/vanilla/wiki-page/80/complex-runes-guide-infuser-tomes-and-every-rune-2026/",
+ "abilities": [
+  {
+   "name": "Fortify",
+   "item": "Backpack",
+   "cooldowns": [
+    180
+   ],
+   "aliases": [],
+   "crate": "vkit_red",
+   "color": "E53935"
+  },
+  {
+   "name": "Safe Zone",
+   "item": "Backpack",
+   "cooldowns": [
+    180
+   ],
+   "aliases": [],
+   "crate": "vkit_blue",
+   "color": "1E88E5"
+  },
+  {
+   "name": "Bonesaw",
+   "item": "Axe",
+   "cooldowns": [
+    85,
+    80,
+    75,
+    70,
+    65
+   ],
+   "aliases": [],
+   "crate": "bone",
+   "color": "E8DFC8"
+  },
+  {
+   "name": "Black Hole",
+   "item": "Backpack",
+   "cooldowns": [
+    180
+   ],
+   "aliases": [],
+   "crate": "void",
+   "color": "6A4FB5"
+  },
+  {
+   "name": "Eldritch Call",
+   "item": "Boots",
+   "cooldowns": [
+    60
+   ],
+   "aliases": [],
+   "crate": "void",
+   "color": "6A4FB5"
+  },
+  {
+   "name": "Swallowing Darkness",
+   "item": "Crossbow",
+   "cooldowns": [
+    75
+   ],
+   "aliases": [],
+   "crate": "void",
+   "color": "6A4FB5"
+  },
+  {
+   "name": "Colossal Cleave",
+   "item": "Axe",
+   "cooldowns": [
+    85,
+    80,
+    75,
+    70,
+    65
+   ],
+   "aliases": [],
+   "crate": "oni",
+   "color": "C62828"
+  },
+  {
+   "name": "Delayed Cut",
+   "item": "Sword",
+   "cooldowns": [
+    50,
+    45,
+    40,
+    35,
+    30
+   ],
+   "aliases": [],
+   "crate": "oni",
+   "color": "C62828"
+  },
+  {
+   "name": "Domain Expansion",
+   "item": "Backpack",
+   "cooldowns": [
+    180
+   ],
+   "aliases": [],
+   "crate": "oni",
+   "color": "C62828"
+  },
+  {
+   "name": "Living Shadow",
+   "item": "Leggings",
+   "cooldowns": [
+    120,
+    110,
+    100,
+    90,
+    80
+   ],
+   "aliases": [],
+   "crate": "oni",
+   "color": "C62828"
+  },
+  {
+   "name": "Shadow Slip",
+   "item": "Boots",
+   "cooldowns": [
+    55,
+    45,
+    35,
+    25,
+    15
+   ],
+   "aliases": [],
+   "crate": "oni",
+   "color": "C62828"
+  },
+  {
+   "name": "Beachball",
+   "item": "Backpack",
+   "cooldowns": [
+    120
+   ],
+   "aliases": [],
+   "crate": "tropical",
+   "color": "1DE9B6"
+  },
+  {
+   "name": "Bermuda Triangle",
+   "item": "Chestplate",
+   "cooldowns": [
+    180
+   ],
+   "aliases": [],
+   "crate": "tropical",
+   "color": "1DE9B6"
+  },
+  {
+   "name": "Vine Swing",
+   "item": "Leggings",
+   "cooldowns": [
+    90
+   ],
+   "aliases": [],
+   "crate": "tropical",
+   "color": "1DE9B6"
+  },
+  {
+   "name": "Hard Light",
+   "item": "Shovel",
+   "cooldowns": [
+    0.2
+   ],
+   "aliases": [],
+   "crate": "prismatic",
+   "color": "B388FF"
+  },
+  {
+   "name": "Light Speed",
+   "item": "Boots",
+   "cooldowns": [
+    60
+   ],
+   "aliases": [],
+   "crate": "prismatic",
+   "color": "B388FF"
+  },
+  {
+   "name": "Invocation",
+   "item": "Sword",
+   "cooldowns": [
+    120,
+    105,
+    90,
+    75,
+    60
+   ],
+   "aliases": [],
+   "crate": "prismatic",
+   "color": "B388FF"
+  },
+  {
+   "name": "Super Star",
+   "item": "Backpack",
+   "cooldowns": [
+    300
+   ],
+   "aliases": [],
+   "crate": "prismatic",
+   "color": "B388FF"
+  },
+  {
+   "name": "Apex Plunge",
+   "item": "Leggings",
+   "cooldowns": [
+    180,
+    160,
+    140,
+    120,
+    100
+   ],
+   "aliases": [],
+   "crate": "zenith",
+   "color": "D4AF37"
+  },
+  {
+   "name": "Ascension",
+   "item": "Backpack",
+   "cooldowns": [
+    240,
+    230,
+    220,
+    210,
+    200,
+    190,
+    180,
+    170,
+    160,
+    150
+   ],
+   "aliases": [],
+   "crate": "zenith",
+   "color": "D4AF37"
+  },
+  {
+   "name": "Chittering Scarabs",
+   "item": "Crossbow",
+   "cooldowns": [
+    150
+   ],
+   "aliases": [],
+   "crate": "zenith",
+   "color": "D4AF37"
+  },
+  {
+   "name": "Blizzard",
+   "item": "Backpack",
+   "cooldowns": [
+    90
+   ],
+   "aliases": [],
+   "crate": "cryo",
+   "color": "81D4FA"
+  },
+  {
+   "name": "Expel Cold",
+   "item": "Boots",
+   "cooldowns": [
+    70,
+    60,
+    50,
+    40,
+    30
+   ],
+   "aliases": [],
+   "crate": "cryo",
+   "color": "81D4FA"
+  },
+  {
+   "name": "Flurry",
+   "item": "Leggings",
+   "cooldowns": [
+    72,
+    64,
+    56,
+    48,
+    40
+   ],
+   "aliases": [],
+   "crate": "cryo",
+   "color": "81D4FA"
+  },
+  {
+   "name": "Ice Block",
+   "item": "Chestplate",
+   "cooldowns": [
+    180,
+    170,
+    160,
+    150,
+    140
+   ],
+   "aliases": [],
+   "crate": "cryo",
+   "color": "81D4FA"
+  },
+  {
+   "name": "Ice Pillar",
+   "item": "Sword",
+   "cooldowns": [
+    120
+   ],
+   "aliases": [],
+   "crate": "cryo",
+   "color": "81D4FA"
+  },
+  {
+   "name": "All In",
+   "item": "Chestplate",
+   "cooldowns": [
+    180
+   ],
+   "aliases": [],
+   "crate": "ace",
+   "color": "E57373"
+  },
+  {
+   "name": "Bluff",
+   "item": "Crossbow",
+   "cooldowns": [
+    180
+   ],
+   "aliases": [],
+   "crate": "ace",
+   "color": "E57373"
+  },
+  {
+   "name": "Royal Flush",
+   "item": "Backpack",
+   "cooldowns": [
+    120
+   ],
+   "aliases": [],
+   "crate": "ace",
+   "color": "E57373"
+  },
+  {
+   "name": "Shuffle Deck",
+   "item": "Boots",
+   "cooldowns": [
+    540,
+    480,
+    420,
+    360,
+    300
+   ],
+   "aliases": [],
+   "crate": "ace",
+   "color": "E57373"
+  },
+  {
+   "name": "Wild Card",
+   "item": "Leggings",
+   "cooldowns": [
+    40,
+    35,
+    30,
+    25,
+    20
+   ],
+   "aliases": [],
+   "crate": "ace",
+   "color": "E57373"
+  },
+  {
+   "name": "Banshee's Wail",
+   "item": "Helmet",
+   "cooldowns": [
+    120
+   ],
+   "aliases": [],
+   "crate": "ghost",
+   "color": "9FA8DA"
+  },
+  {
+   "name": "Ectoplasm",
+   "item": "Bow",
+   "cooldowns": [
+    120,
+    100,
+    80,
+    60,
+    40
+   ],
+   "aliases": [],
+   "crate": "ghost",
+   "color": "9FA8DA"
+  },
+  {
+   "name": "Horsemen of the Apocalypse",
+   "item": "Backpack",
+   "cooldowns": [
+    240,
+    220,
+    200,
+    180,
+    160,
+    140,
+    120,
+    100,
+    80,
+    60
+   ],
+   "aliases": [],
+   "crate": "ghost",
+   "color": "9FA8DA"
+  },
+  {
+   "name": "Wraithwalk",
+   "item": "Boots",
+   "cooldowns": [
+    90
+   ],
+   "aliases": [],
+   "crate": "ghost",
+   "color": "9FA8DA"
+  },
+  {
+   "name": "Blinkshot",
+   "item": "Bow",
+   "cooldowns": [
+    80,
+    70,
+    60,
+    50,
+    40
+   ],
+   "aliases": [],
+   "crate": "ender",
+   "color": "D500F9"
+  },
+  {
+   "name": "Dragon Breath",
+   "item": "Backpack",
+   "cooldowns": [
+    180
+   ],
+   "aliases": [],
+   "crate": "ender",
+   "color": "D500F9"
+  },
+  {
+   "name": "Eye Tracker",
+   "item": "Crossbow",
+   "cooldowns": [
+    80
+   ],
+   "aliases": [],
+   "crate": "ender",
+   "color": "D500F9"
+  },
+  {
+   "name": "Gateway",
+   "item": "Leggings",
+   "cooldowns": [
+    300,
+    270,
+    240,
+    210,
+    180
+   ],
+   "aliases": [],
+   "crate": "ender",
+   "color": "D500F9",
+   "confirm": "created two portals"
+  },
+  {
+   "name": "Death Realm",
+   "item": "Sword",
+   "cooldowns": [
+    250,
+    240,
+    230,
+    220,
+    210
+   ],
+   "aliases": [],
+   "crate": "hades",
+   "color": "FF5722"
+  },
+  {
+   "name": "Wailing Souls",
+   "item": "Boots",
+   "cooldowns": [
+    112,
+    104,
+    96,
+    88,
+    80
+   ],
+   "aliases": [],
+   "crate": "hades",
+   "color": "FF5722"
+  },
+  {
+   "name": "Green Shell",
+   "item": "Sword",
+   "cooldowns": [
+    45
+   ],
+   "aliases": [],
+   "crate": "pool_party",
+   "color": "00ACC1"
+  },
+  {
+   "name": "Sandcastle",
+   "item": "Bow",
+   "cooldowns": [
+    60
+   ],
+   "aliases": [],
+   "crate": "pool_party",
+   "color": "00ACC1"
+  },
+  {
+   "name": "Sharknado",
+   "item": "Backpack",
+   "cooldowns": [
+    180
+   ],
+   "aliases": [],
+   "crate": "pool_party",
+   "color": "00ACC1"
+  },
+  {
+   "name": "Solar Beam",
+   "item": "Pickaxe",
+   "cooldowns": [
+    60
+   ],
+   "aliases": [],
+   "crate": "pool_party",
+   "color": "00ACC1"
+  },
+  {
+   "name": "Dead Man's Chest",
+   "item": "Backpack",
+   "cooldowns": [
+    300
+   ],
+   "aliases": [],
+   "crate": "pirate",
+   "color": "8D6E63"
+  },
+  {
+   "name": "Parlay",
+   "item": "Chestplate",
+   "cooldowns": [
+    300
+   ],
+   "aliases": [],
+   "crate": "circus",
+   "color": "FF8A80"
+  },
+  {
+   "name": "Swarm",
+   "item": "Backpack",
+   "cooldowns": [
+    180
+   ],
+   "aliases": [],
+   "crate": "bee",
+   "color": "F9A825"
+  },
+  {
+   "name": "Sting Like a Bee",
+   "item": "Sword",
+   "cooldowns": [
+    60
+   ],
+   "aliases": [],
+   "crate": "bee",
+   "color": "F9A825"
+  },
+  {
+   "name": "Honey Swirl",
+   "item": "Boots",
+   "cooldowns": [
+    180
+   ],
+   "aliases": [],
+   "crate": "bee",
+   "color": "F9A825"
+  },
+  {
+   "name": "Circus Cannon",
+   "item": "Leggings",
+   "cooldowns": [
+    90
+   ],
+   "aliases": [],
+   "crate": "circus",
+   "color": "FF8A80"
+  },
+  {
+   "name": "Clown Car",
+   "item": "Backpack",
+   "cooldowns": [
+    120
+   ],
+   "aliases": [],
+   "crate": "circus",
+   "color": "FF8A80"
+  },
+  {
+   "name": "Culling Shout",
+   "item": "Hoe",
+   "cooldowns": [
+    40
+   ],
+   "aliases": [],
+   "crate": "sparta",
+   "color": "CD7F32"
+  },
+  {
+   "name": "Grand Strike",
+   "item": "Sword",
+   "cooldowns": [
+    80,
+    70,
+    60,
+    50,
+    40
+   ],
+   "aliases": [],
+   "crate": "sparta",
+   "color": "CD7F32"
+  },
+  {
+   "name": "Phalanx",
+   "item": "Backpack",
+   "cooldowns": [
+    180
+   ],
+   "aliases": [],
+   "crate": "sparta",
+   "color": "CD7F32"
+  },
+  {
+   "name": "Reposition",
+   "item": "Bow",
+   "cooldowns": [
+    60,
+    50,
+    40,
+    30,
+    20
+   ],
+   "aliases": [],
+   "crate": "sparta",
+   "color": "CD7F32"
+  },
+  {
+   "name": "This Is Sparta",
+   "item": "Boots",
+   "cooldowns": [
+    50,
+    45,
+    40,
+    35,
+    30
+   ],
+   "aliases": [],
+   "crate": "sparta",
+   "color": "CD7F32"
+  },
+  {
+   "name": "Unstoppable Force",
+   "item": "Leggings",
+   "cooldowns": [
+    130,
+    120,
+    110,
+    100,
+    90
+   ],
+   "aliases": [],
+   "crate": "sparta",
+   "color": "CD7F32"
+  },
+  {
+   "name": "Christmas Jingle",
+   "item": "Backpack",
+   "cooldowns": [
+    180
+   ],
+   "aliases": [],
+   "crate": "christmas",
+   "color": "E53935"
+  },
+  {
+   "name": "Freeze Breath",
+   "item": "Sword",
+   "cooldowns": [
+    120
+   ],
+   "aliases": [],
+   "crate": "christmas",
+   "color": "E53935"
+  },
+  {
+   "name": "Gift Wrap",
+   "item": "Full armor set",
+   "cooldowns": [
+    300
+   ],
+   "aliases": [],
+   "crate": "christmas",
+   "color": "E53935"
+  },
+  {
+   "name": "Makeshift Sleigh",
+   "item": "Boots",
+   "cooldowns": [
+    70,
+    65,
+    60,
+    55,
+    50
+   ],
+   "aliases": [],
+   "crate": "christmas",
+   "color": "E53935"
+  },
+  {
+   "name": "Attractor",
+   "item": "Boots",
+   "cooldowns": [
+    60
+   ],
+   "aliases": [],
+   "crate": "gravity",
+   "color": "26A69A"
+  },
+  {
+   "name": "Block Launcher",
+   "item": "Shovel",
+   "cooldowns": [
+    0.3
+   ],
+   "aliases": [],
+   "crate": "gravity",
+   "color": "26A69A"
+  },
+  {
+   "name": "Gravity Harness",
+   "item": "Full armor set",
+   "cooldowns": [
+    10
+   ],
+   "aliases": [],
+   "crate": "gravity",
+   "color": "26A69A"
+  },
+  {
+   "name": "Photon Laser",
+   "item": "Bow",
+   "cooldowns": [],
+   "aliases": [],
+   "crate": "gravity",
+   "color": "26A69A"
+  },
+  {
+   "name": "Reconstruction",
+   "item": "Backpack",
+   "cooldowns": [
+    180
+   ],
+   "aliases": [],
+   "crate": "gravity",
+   "color": "26A69A"
+  },
+  {
+   "name": "Repulsor",
+   "item": "Boots",
+   "cooldowns": [
+    60
+   ],
+   "aliases": [],
+   "crate": "gravity",
+   "color": "26A69A"
+  },
+  {
+   "name": "Rewind",
+   "item": "Chestplate",
+   "cooldowns": [
+    540,
+    480,
+    420,
+    360,
+    300
+   ],
+   "aliases": [],
+   "crate": "aero",
+   "color": "90A4AE"
+  },
+  {
+   "name": "Sonar",
+   "item": "Helmet",
+   "cooldowns": [
+    180,
+    150,
+    120,
+    90,
+    60
+   ],
+   "aliases": [],
+   "crate": "aero",
+   "color": "90A4AE"
+  },
+  {
+   "name": "Swift Strike",
+   "item": "Leggings",
+   "cooldowns": [
+    60,
+    55,
+    50,
+    45,
+    40
+   ],
+   "aliases": [],
+   "crate": "aero",
+   "color": "90A4AE"
+  },
+  {
+   "name": "Nature Reserve",
+   "item": "Backpack",
+   "cooldowns": [
+    180
+   ],
+   "aliases": [],
+   "crate": "panda",
+   "color": "8BC34A"
+  },
+  {
+   "name": "Roll",
+   "item": "Leggings",
+   "cooldowns": [
+    80,
+    70,
+    60,
+    50,
+    40
+   ],
+   "aliases": [],
+   "crate": "panda",
+   "color": "8BC34A"
+  },
+  {
+   "name": "Rolling Panda",
+   "item": "Pickaxe",
+   "cooldowns": [
+    180,
+    150,
+    120,
+    90,
+    60
+   ],
+   "aliases": [],
+   "crate": "panda",
+   "color": "8BC34A"
+  },
+  {
+   "name": "Sneeze",
+   "item": "Helmet",
+   "cooldowns": [
+    120
+   ],
+   "aliases": [],
+   "crate": "panda",
+   "color": "8BC34A"
+  },
+  {
+   "name": "Ascent",
+   "item": "Leggings",
+   "cooldowns": [
+    180,
+    150,
+    120,
+    90,
+    60
+   ],
+   "aliases": [],
+   "crate": "aero",
+   "color": "90A4AE"
+  },
+  {
+   "name": "Cup of Life",
+   "item": "Relic",
+   "cooldowns": [
+    1200
+   ],
+   "aliases": [],
+   "crate": "holy",
+   "color": "FFF59D"
+  },
+  {
+   "name": "Holy Nova",
+   "item": "Boots",
+   "cooldowns": [
+    120
+   ],
+   "aliases": [],
+   "crate": "holy",
+   "color": "FFF59D"
+  },
+  {
+   "name": "Holy Water",
+   "item": "Crossbow",
+   "cooldowns": [
+    90
+   ],
+   "aliases": [],
+   "crate": "holy",
+   "color": "FFF59D"
+  },
+  {
+   "name": "Martyr",
+   "item": "Chestplate",
+   "cooldowns": [
+    300,
+    240,
+    180,
+    120,
+    60
+   ],
+   "aliases": [],
+   "crate": "holy",
+   "color": "FFF59D"
+  },
+  {
+   "name": "Prayer",
+   "item": "Fishing rod",
+   "cooldowns": [
+    330,
+    300,
+    270,
+    240,
+    210,
+    180,
+    150,
+    120,
+    90,
+    60
+   ],
+   "aliases": [],
+   "crate": "holy",
+   "color": "FFF59D"
+  },
+  {
+   "name": "Radiant Twister",
+   "item": "Axe",
+   "cooldowns": [
+    20,
+    16,
+    12,
+    8,
+    4
+   ],
+   "aliases": [],
+   "crate": "holy",
+   "color": "FFF59D"
+  },
+  {
+   "name": "Blood Transfusion",
+   "item": "Relic",
+   "cooldowns": [
+    1200
+   ],
+   "aliases": [],
+   "crate": "ritual",
+   "color": "8E0000"
+  },
+  {
+   "name": "Reanimated Labor",
+   "item": "Hoe",
+   "cooldowns": [
+    180
+   ],
+   "aliases": [],
+   "crate": "ritual",
+   "color": "8E0000"
+  },
+  {
+   "name": "Ritual Circle",
+   "item": "Chestplate",
+   "cooldowns": [
+    180
+   ],
+   "aliases": [],
+   "crate": "ritual",
+   "color": "8E0000"
+  },
+  {
+   "name": "Sell Soul",
+   "item": "Leggings",
+   "cooldowns": [
+    0.1
+   ],
+   "aliases": [],
+   "crate": "ritual",
+   "color": "8E0000"
+  },
+  {
+   "name": "Ancestral Chant",
+   "item": "Leggings",
+   "cooldowns": [
+    30
+   ],
+   "aliases": [],
+   "crate": "tribal",
+   "color": "2E7D32"
+  },
+  {
+   "name": "Chieftain Stomp",
+   "item": "Boots",
+   "cooldowns": [
+    140,
+    120,
+    100,
+    80,
+    60
+   ],
+   "aliases": [],
+   "crate": "tribal",
+   "color": "2E7D32"
+  },
+  {
+   "name": "Jungle Trap",
+   "item": "Bow",
+   "cooldowns": [
+    120
+   ],
+   "aliases": [],
+   "crate": "tribal",
+   "color": "2E7D32"
+  },
+  {
+   "name": "Rain Dance",
+   "item": "Chestplate",
+   "cooldowns": [
+    180
+   ],
+   "aliases": [],
+   "crate": "tribal",
+   "color": "2E7D32"
+  },
+  {
+   "name": "Saltwater Slash",
+   "item": "Sword",
+   "cooldowns": [
+    80,
+    70,
+    60,
+    50,
+    40
+   ],
+   "aliases": [],
+   "crate": "tribal",
+   "color": "2E7D32"
+  },
+  {
+   "name": "Light Beam",
+   "item": "Axe",
+   "cooldowns": [
+    60
+   ],
+   "aliases": [],
+   "crate": "arcane",
+   "color": "7C4DFF"
+  },
+  {
+   "name": "Mana Burst",
+   "item": "Shovel",
+   "cooldowns": [
+    180,
+    165,
+    150,
+    135,
+    120
+   ],
+   "aliases": [],
+   "crate": "arcane",
+   "color": "7C4DFF"
+  },
+  {
+   "name": "Physical Ward",
+   "item": "Leggings",
+   "cooldowns": [
+    120
+   ],
+   "aliases": [],
+   "crate": "arcane",
+   "color": "7C4DFF"
+  },
+  {
+   "name": "Hippity Hop",
+   "item": "Leggings",
+   "cooldowns": [
+    60
+   ],
+   "aliases": [],
+   "crate": "easter",
+   "color": "A5D6A7"
+  },
+  {
+   "name": "Rabbit Pounce",
+   "item": "Boots",
+   "cooldowns": [
+    120
+   ],
+   "aliases": [],
+   "crate": "easter",
+   "color": "A5D6A7"
+  },
+  {
+   "name": "Clouds of Affection",
+   "item": "Chestplate",
+   "cooldowns": [
+    120
+   ],
+   "aliases": [],
+   "crate": "valentine",
+   "color": "FF69B4"
+  },
+  {
+   "name": "Couples Connection",
+   "item": "Backpack",
+   "cooldowns": [
+    288,
+    276,
+    264,
+    252,
+    240,
+    228,
+    216,
+    204,
+    192,
+    180
+   ],
+   "aliases": [],
+   "crate": "valentine",
+   "color": "FF69B4"
+  },
+  {
+   "name": "Inseparable Bond",
+   "item": "Leggings",
+   "cooldowns": [
+    180
+   ],
+   "aliases": [],
+   "crate": "valentine",
+   "color": "FF69B4"
+  },
+  {
+   "name": "Intoxicating Love",
+   "item": "Boots",
+   "cooldowns": [
+    300
+   ],
+   "aliases": [],
+   "crate": "valentine",
+   "color": "FF69B4"
+  },
+  {
+   "name": "Lovestruck",
+   "item": "Shovel",
+   "cooldowns": [
+    160,
+    140,
+    120,
+    100,
+    80
+   ],
+   "aliases": [],
+   "crate": "valentine",
+   "color": "FF69B4"
+  },
+  {
+   "name": "Carol of Cheer",
+   "item": "Backpack",
+   "cooldowns": [
+    1800,
+    1700,
+    1600,
+    1500,
+    1400,
+    1300,
+    1200,
+    1100,
+    1000,
+    900
+   ],
+   "aliases": [],
+   "crate": "christmas",
+   "color": "E53935"
+  },
+  {
+   "name": "Christmas Spirits",
+   "item": "Axe",
+   "cooldowns": [
+    90
+   ],
+   "aliases": [],
+   "crate": "christmas",
+   "color": "E53935"
+  },
+  {
+   "name": "Present Power Up",
+   "item": "Chestplate",
+   "cooldowns": [
+    60
+   ],
+   "aliases": [],
+   "crate": "christmas",
+   "color": "E53935"
+  },
+  {
+   "name": "Illusion",
+   "item": "Helmet",
+   "cooldowns": [
+    180
+   ],
+   "aliases": [],
+   "crate": "halloween",
+   "color": "FF6D00"
+  },
+  {
+   "name": "Jack-o'-Turret",
+   "item": "Crossbow",
+   "cooldowns": [
+    120
+   ],
+   "aliases": [],
+   "crate": "halloween",
+   "color": "FF6D00"
+  },
+  {
+   "name": "Jockey",
+   "item": "Bow",
+   "cooldowns": [
+    120
+   ],
+   "aliases": [],
+   "crate": "halloween",
+   "color": "FF6D00"
+  },
+  {
+   "name": "Grave Grip",
+   "item": "Shovel",
+   "cooldowns": [
+    120,
+    90,
+    60
+   ],
+   "aliases": [
+    "Monster Grab"
+   ],
+   "crate": "halloween",
+   "color": "FF6D00"
+  },
+  {
+   "name": "Red Rain",
+   "item": "Axe",
+   "cooldowns": [
+    60
+   ],
+   "aliases": [],
+   "crate": "halloween",
+   "color": "FF6D00"
+  },
+  {
+   "name": "Sticky Situation",
+   "item": "Leggings",
+   "cooldowns": [
+    120
+   ],
+   "aliases": [],
+   "crate": "halloween",
+   "color": "FF6D00"
+  },
+  {
+   "name": "Webslinger",
+   "item": "Boots",
+   "cooldowns": [
+    180
+   ],
+   "aliases": [],
+   "crate": "halloween",
+   "color": "FF6D00"
+  },
+  {
+   "name": "Cyber Slash",
+   "item": "Axe",
+   "cooldowns": [
+    30
+   ],
+   "aliases": [],
+   "crate": "cyber",
+   "color": "00E5FF"
+  },
+  {
+   "name": "Dimension Hop",
+   "item": "Sword",
+   "cooldowns": [
+    120,
+    105,
+    90,
+    75,
+    60
+   ],
+   "aliases": [],
+   "crate": "cyber",
+   "color": "00E5FF"
+  },
+  {
+   "name": "Magic Overload",
+   "item": "Chestplate",
+   "cooldowns": [
+    180
+   ],
+   "aliases": [],
+   "crate": "cyber",
+   "color": "00E5FF"
+  },
+  {
+   "name": "Power Pylon",
+   "item": "Crossbow",
+   "cooldowns": [
+    180
+   ],
+   "aliases": [],
+   "crate": "cyber",
+   "color": "00E5FF"
+  },
+  {
+   "name": "Flash",
+   "item": "Leggings",
+   "cooldowns": [
+    120,
+    100,
+    80,
+    60,
+    40
+   ],
+   "aliases": [],
+   "crate": "cyber",
+   "color": "00E5FF"
+  },
+  {
+   "name": "Hover Sequence",
+   "item": "Helmet",
+   "cooldowns": [
+    80,
+    70,
+    60,
+    50,
+    40
+   ],
+   "aliases": [],
+   "crate": "storm",
+   "color": "FFEA00"
+  },
+  {
+   "name": "Overclock",
+   "item": "Hoe",
+   "cooldowns": [
+    170,
+    160,
+    150,
+    140,
+    130,
+    120,
+    110,
+    100,
+    90,
+    80
+   ],
+   "aliases": [],
+   "crate": "storm",
+   "color": "FFEA00"
+  },
+  {
+   "name": "Electrosphere",
+   "item": "Leggings",
+   "cooldowns": [
+    180
+   ],
+   "aliases": [],
+   "crate": "storm",
+   "color": "FFEA00"
+  },
+  {
+   "name": "Lightning Rod",
+   "item": "Chestplate",
+   "cooldowns": [
+    60
+   ],
+   "aliases": [],
+   "crate": "storm",
+   "color": "FFEA00"
+  },
+  {
+   "name": "Resonant Shockwave",
+   "item": "Boots",
+   "cooldowns": [
+    40
+   ],
+   "aliases": [],
+   "crate": "storm",
+   "color": "FFEA00"
+  },
+  {
+   "name": "Rumbling Resistance",
+   "item": "Backpack",
+   "cooldowns": [
+    120
+   ],
+   "aliases": [],
+   "crate": "storm",
+   "color": "FFEA00"
+  },
+  {
+   "name": "Singularity",
+   "item": "Crossbow",
+   "cooldowns": [
+    180
+   ],
+   "aliases": [],
+   "crate": "storm",
+   "color": "FFEA00"
+  },
+  {
+   "name": "Universal Dash",
+   "item": "Sword",
+   "cooldowns": [
+    90
+   ],
+   "aliases": [],
+   "crate": "storm",
+   "color": "FFEA00"
+  },
+  {
+   "name": "Honorable Blade",
+   "item": "Sword",
+   "cooldowns": [
+    60,
+    55,
+    50,
+    45,
+    40
+   ],
+   "aliases": [],
+   "crate": "samurai",
+   "color": "FF1744"
+  },
+  {
+   "name": "Kamikaze",
+   "item": "Axe",
+   "cooldowns": [
+    180
+   ],
+   "aliases": [],
+   "crate": "samurai",
+   "color": "FF1744"
+  },
+  {
+   "name": "High on Love",
+   "item": "Boots",
+   "cooldowns": [
+    300,
+    240,
+    180,
+    120,
+    60
+   ],
+   "aliases": [],
+   "crate": "valentine",
+   "color": "FF69B4"
+  },
+  {
+   "name": "Happy Holidays",
+   "item": "Sword",
+   "cooldowns": [
+    540,
+    480,
+    420,
+    360,
+    300
+   ],
+   "aliases": [],
+   "crate": "christmas",
+   "color": "E53935"
+  },
+  {
+   "name": "Toxic Forcefield",
+   "item": "Axe",
+   "cooldowns": [],
+   "aliases": [],
+   "crate": "toxic",
+   "color": "76FF03"
+  },
+  {
+   "name": "Smoke Out",
+   "item": "Helmet",
+   "cooldowns": [
+    180
+   ],
+   "aliases": [],
+   "crate": "vkit_red",
+   "color": "E53935"
+  },
+  {
+   "name": "Dash",
+   "item": "Leggings",
+   "cooldowns": [
+    50
+   ],
+   "aliases": [],
+   "crate": "vkit_red",
+   "color": "E53935"
+  },
+  {
+   "name": "Stim Pack",
+   "item": "Crossbow",
+   "cooldowns": [
+    150
+   ],
+   "aliases": [],
+   "crate": "vkit_blue",
+   "color": "1E88E5"
+  },
+  {
+   "name": "Stomp",
+   "item": "Leggings",
+   "cooldowns": [
+    150
+   ],
+   "aliases": [],
+   "crate": "vkit_blue",
+   "color": "1E88E5"
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.example.runecooldown.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "BossBarHudAccessor",
+    "BossBarHudMixin",
+    "ChatHudMixin",
+    "ClientPlayNetworkHandlerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
